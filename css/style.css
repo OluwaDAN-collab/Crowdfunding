@@ -1,0 +1,26 @@
+:root {
+  --black: hsl(0, 0%, 0%);
+  --Gray-500: hsl(0, 0%, 48%);
+  --Green-400: hsl(176, 50%, 47%);
+  --Green-700: hsl(176, 72%, 28%);
+  --White: hsl(0, 0%, 100%);
+  --Blue-700: hsl(228, 45%, 44%);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "Commissioner";
+  src: url("../fonts/Commissioner-Regular.ttf") format("truetype");
+}
+
+body {
+  font-family: "Commissioner", sans-serif;
+  background-color: var(--White);
+  font-size: 11px;
+  text-align: center;
+}
